@@ -53,7 +53,7 @@ export function activate(context: vscode.ExtensionContext) {
 
                 } catch (error: any) {
 
-                    console.error(error);
+                    
 
                     vscode.window.showErrorMessage(
                         error?.response?.data?.detail ||
