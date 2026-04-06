@@ -3,6 +3,7 @@
   "displayName": "EdgeLab",
   "description": "Generated edge cases and test cases from your code",
   "version": "0.0.1",
+  "publisher": "MeghanaAndhavarapu",
   "engines": {
     "vscode": "^1.110.0"
   },
