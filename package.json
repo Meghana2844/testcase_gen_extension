@@ -53,7 +53,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/Meghana2844/testcase_gen_extension.git"
-  }
+  },
+  "license": "MIT"
 
 }
 
